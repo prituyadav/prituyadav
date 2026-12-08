@@ -1,9 +1,9 @@
 <h1 align="center">Namaste 🙏, I am Pritu Yadav.</h1>
 <h3  align="center">
 I’m a Java Developer with 3+ yrs experience in Java, Spring Boot & REST APIs. Immediate joiner, actively seeking opportunities.
-I am dedicated to developing robust applications that interact with the various parts of web applications. Extensive expertise in website architecture, design, and web design, and web API designs. Problem-solving mindset to optimize my application for better stability and speed. Love to work in a team..</h3>
+I am dedicated to building robust applications that integrate with various parts of web applications. Extensive expertise in website architecture, design, web design, and web API design. I have a problem-solving mindset to optimise my applications for better stability and speed. Love to work in a team. </h3>
 
-<p align="left" > <img src="https://komarev.com/ghpvc/?username=prituyadav&label=Profile%20views&color=0e75b6&style=flat" alt="prituyadav" /> </p>
+<p align="left" > <img src="https://drive.google.com/file/d/1PQ1adcvpfOGhs2n3NQtwYv37DJbIkqOb/view?usp=sharing" /> </p>
 
 
 - 🌱 I’m currently learning **Data Structures and Algorithms** 
